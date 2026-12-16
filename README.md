@@ -1,10 +1,9 @@
 # Quiz Management System Using C
 
-## Mini Hackathon — C Programming Lab
+## Mini Hackathon — C Programming Lab 
 
-- **Team number:** [TeamSeedhaHack]
 - **Batch:** 58 
-- **Team members:** [Aagam Jain], [Dhairya Chawala], [Garvit Nain]
+- **Name:** [Aagam Jain]
 - **Faculty-approved problem statement:** [Quiz management]
 
 ## Problem statement
